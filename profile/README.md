@@ -6,7 +6,7 @@ Open-source Android and web projects by **Sayanth Rock**, from Kerala, India.
 
 ---
 
-## Projects
+## Featured Projects
 
 ### GitHub-Rock
 A native Android app to manage GitHub repositories, issues, pull requests and Actions — with APK downloads, app updates and APK inspection. Built with Kotlin and Jetpack Compose.
@@ -32,6 +32,26 @@ An Android music player app by Sayanth Rock.
 The official website for GitHub Rock.
 
 [Repository](https://github.com/Sayanthrock-Developer/GitHub-Rock-Website)
+
+---
+
+## All Public Repositories
+
+| Repository | What it is |
+| --- | --- |
+| [GitHub-Rock](https://github.com/Sayanthrock-Developer/GitHub-Rock) | Native Android GitHub client |
+| [github-rock-app](https://github.com/Sayanthrock-Developer/github-rock-app) | AI-powered GitHub client and developer workspace |
+| [GitHub-Rock-Backend](https://github.com/Sayanthrock-Developer/GitHub-Rock-Backend) | Backend service for GitHub Rock |
+| [GitHub-Rock-backend-data](https://github.com/Sayanthrock-Developer/GitHub-Rock-backend-data) | Backend data and offline feed cache |
+| [Rock-Release-Hub](https://github.com/Sayanthrock-Developer/Rock-Release-Hub) | Release and artifact manager |
+| [apk-rock](https://github.com/Sayanthrock-Developer/apk-rock) | Android app marketplace |
+| [Rock-music](https://github.com/Sayanthrock-Developer/Rock-music) | Android music player |
+| [GitHub-Rock-Website](https://github.com/Sayanthrock-Developer/GitHub-Rock-Website) | Official GitHub Rock website |
+| [homebrew-github-rock](https://github.com/Sayanthrock-Developer/homebrew-github-rock) | Homebrew tap for GitHub Rock |
+| [GitHub-Rock-scoop-bucket](https://github.com/Sayanthrock-Developer/GitHub-Rock-scoop-bucket) | Scoop bucket for GitHub Rock |
+| [winget-pkgs-GitHub-Rock-](https://github.com/Sayanthrock-Developer/winget-pkgs-GitHub-Rock-) | Winget manifests for GitHub Rock |
+| [ROCKQL](https://github.com/Sayanthrock-Developer/ROCKQL) | Rust project |
+| [.github](https://github.com/Sayanthrock-Developer/.github) | Organisation profile |
 
 ---
 
